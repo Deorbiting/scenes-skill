@@ -1,0 +1,13 @@
+{
+  "name": "scenes",
+  "owner": { "name": "DeepQuery" },
+  "metadata": { "description": "Scenes: finished motion graphics for your agent" },
+  "plugins": [
+    {
+      "name": "scenes",
+      "source": "./",
+      "description": "Find, preview, copy and render finished motion graphics from scenes.design. Connects the Scenes MCP server and adds the scenes skill.",
+      "category": "design"
+    }
+  ]
+}

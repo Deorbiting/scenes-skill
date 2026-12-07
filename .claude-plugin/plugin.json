@@ -1,0 +1,13 @@
+{
+  "name": "scenes",
+  "version": "1.0.0",
+  "description": "Find, preview, copy and render finished motion graphics from the Scenes library (scenes.design). Connects the Scenes MCP server and adds the scenes skill.",
+  "author": { "name": "DeepQuery", "url": "https://scenes.design/?utm_source=skill&utm_medium=agent&utm_campaign=scenes-plugin" },
+  "homepage": "https://scenes.design/?utm_source=skill&utm_medium=agent&utm_campaign=scenes-plugin",
+  "repository": "https://github.com/Deorbiting/scenes-skill",
+  "license": "MIT",
+  "keywords": ["motion-graphics", "video", "animation", "hyperframes", "remotion", "mcp", "explainer-video"],
+  "mcpServers": {
+    "scenes": { "type": "http", "url": "https://scenes.design/mcp" }
+  }
+}
